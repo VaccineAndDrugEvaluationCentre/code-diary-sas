@@ -1,0 +1,86 @@
+
+  Obs  line_no                                                                                                            source_line
+-----  -------  ---------------------------------------------------------------------------------------------------------------------
+    1        1  /*
+    2        2  Just a regular block comment, should not be parsed
+    3        3  */
+    4        4
+    5        5  ** Test comment with special characters:"`&;
+    6        6
+    7        7  /* Inline block comment */
+    8        8
+    9        9  /*
+   10       10  Block comments
+   11       11  **@test Code Diary comment inside block comments;
+   12       12  */
+   13       13
+   14       14  **Example of a comment without keyword;
+   15       15
+   16       16  /**@test Same line Code Diary block comment A*/
+   17       17
+   18       18  /**@test Same line Code Diary block comment B
+   19       19  */
+   20       20
+   21       21  /**
+   22       22  @test Same line Code Diary block comment C*/
+   23       23
+   24       24  **
+   25       25  @test Different line Code Diary line comment A
+   26       26  ;
+   27       27
+   28       28  **@test Different line Code Diary line comment B
+   29       29  ;
+   30       30
+   31       31  **
+   32       32  @test Different line Code Diary line comment C;
+   33       33
+   34       34  data /**@test A tricky Code Diary
+   35       35    comment*/ _null_;
+   36       36    var_one = 1; **@test A Code Diary comment after code (not supported);
+   37       37  run;
+   38       38
+   39       39  /**
+   40       40  @excl.person Exclude Martians from analysis
+   41       41  @excl.person Exclude terrestrial gods.
+   42       42  */
+   43       43
+   44       44  * Some code;
+   45       45  %put Executing project_script.sas;
+   46       46
+   47       47  **@excl.time Exclude any record before 1960;
+   48       48
+   49       49  * Some code;
+   50       50
+   51       51  /**
+   52       52  @stat Use the fanciest order of tests
+   53       53  1. The Atlantic test procedures
+   54       54  2. The Pacific test procedures
+   55       55  3. The Arctic test procedures
+   56       56  */
+   57       57
+   58       58  * Some code;
+   59       59
+   60       60  **@stat We use alpha=0.05 in all tests;
+   61       61
+   62       62  * Some code;
+   63       63
+   64       64  **@todo Insert this code from reference Qwerty (Nature, 2345);
+   65       65
+   66       66
+   67       67  **@analysis Use the Milkyway default analysis for grouping of people;
+   68       68  **The Milkyway has stars, this is a test for a single-line two star that is appended to the above in markdown / HTML;
+   69       69
+   70       70  **@regex Essential definitions for the text-parsing regex.;
+   71       71  * Additional code that defines a number of useful regexes; * the above two-star line should be parsed;
+   72       72  * but these single asterix lines should *not* be parsed *nor* appear;
+   73       73
+   74       74  **@test Longer, multiple line comment test;
+   75       75  **This is an example of a multiple-line two star SAS comment over multiple lines
+   76       76    as a single consecutive comment, it is terminated only
+   77       77    by the semicolon;
+   78       78
+   79       79  * Sample code here;
+   80       80  data _null_;
+   81       81    set _null_;
+   82       82  run;
+

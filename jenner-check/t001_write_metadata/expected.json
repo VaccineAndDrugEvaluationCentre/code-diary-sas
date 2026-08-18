@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-18T21:50:00Z",
+  "_captured_run_id": "r_00b52b37433c498185fedb1823e81110",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA _null_",
+    "% Title for output document, just an example (v 1.2.3)",
+    "% Christiaan Righolt, Robert Bisewski, Barret Monchka, Salah Mahmud; Vaccine and Drug Evaluation Centre (VDEC)",
+    "NOTE: Read 3 rows from"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
