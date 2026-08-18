@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref MAINF assigned to /tmp/work/r_8f8bef5ff36b48eb8a06f50602863502/work/18b4f4b3-8808-4f1c-b7e6-8acc19674236/project_script.sas.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref mainf (/tmp/work/r_8f8bef5ff36b48eb8a06f50602863502/work/18b4f4b3-8808-4f1c-b7e6-8acc19674236/project_script.sas)
+NOTE: DATA _null_ completed. Output written to fileref mainf (/tmp/work/r_8f8bef5ff36b48eb8a06f50602863502/work/18b4f4b3-8808-4f1c-b7e6-8acc19674236/project_script.sas)
+NOTE: DATA work.script_lines
+
+NOTE: Reading from fileref /tmp/work/r_8f8bef5ff36b48eb8a06f50602863502/work/18b4f4b3-8808-4f1c-b7e6-8acc19674236/project_script.sas (work/18b4f4b3-8808-4f1c-b7e6-8acc19674236/project_script.sas)
+
+NOTE: Read 82 rows from /tmp/work/r_8f8bef5ff36b48eb8a06f50602863502/work/18b4f4b3-8808-4f1c-b7e6-8acc19674236/project_script.sas.
+NOTE: Wrote work.script_lines (82 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.script_lines
+
+NOTE: PROC PRINT completed: 82 observations printed, 2 variables

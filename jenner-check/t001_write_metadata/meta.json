@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_write_metadata",
+  "source_file": "source/code_diary.sas",
+  "source_blob_sha": "ffc5865b8ab6612f2b9ba2e65d79e4f0e5fd6d7f",
+  "source_commit": "67ec87261e70c1533cb4996c1189f6084bdf5a1e",
+  "notes": "%write_metadata (defined in source/code_diary.sas, the macro %code_diary calls internally to write the pandoc-style metadata header) called verbatim with the real @main :title/:authors/:org/:version values from demo/project_main.sas. Output matches the first three lines of the repo's own committed demo/output-coder.md. Adapted only to open the target file via a macro-variable-held quoted path (matching %code_diary's own call-site pattern) rather than a bare filename argument."
+}

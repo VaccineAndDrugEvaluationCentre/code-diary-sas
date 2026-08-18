@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-18T21:52:00Z",
+  "_captured_run_id": "r_8f8bef5ff36b48eb8a06f50602863502",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.script_lines",
+    "NOTE: Read 82 rows from",
+    "NOTE: Wrote work.script_lines (82 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 82 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "Just a regular block comment, should not be parsed",
+    "@excl.person Exclude Martians from analysis",
+    "**@todo Insert this code from reference Qwerty (Nature, 2345);"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

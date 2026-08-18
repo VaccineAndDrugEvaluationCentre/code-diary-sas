@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_read_file_lines",
+  "source_file": "source/code_diary.sas",
+  "source_blob_sha": "ffc5865b8ab6612f2b9ba2e65d79e4f0e5fd6d7f",
+  "source_commit": "67ec87261e70c1533cb4996c1189f6084bdf5a1e",
+  "notes": "%read_file_lines (defined in source/code_diary.sas, the macro %read_through_includes calls internally to slurp each source file into a script_no/line_no/source_line dataset) called verbatim against the repo's own demo/project_script.sas content (82 lines, byte-identical to the committed file, materialized via PUT since only script text is uploaded). PROC PRINT confirms all 82 lines round-trip correctly, including the tricky embedded comment-delimiter and special-character lines the file was written to exercise. len_line is set to 1023 to match the value %code_diary's own body normally establishes as a global before calling this macro."
+}
